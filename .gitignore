@@ -1,0 +1,40 @@
+﻿# Virtual Environments
+venv/
+env/
+.env/
+
+# Python Cache & Notebook Checkpoints
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw Datasets & Image Dumps
+external_data/
+final_test_set/
+noised_dataset/
+test_images_sampled/
+
+# Heavy Weights & Features (hosted on Hugging Face)
+models/
+*.bin
+*.onnx
+*.npz
+*.npy
+
+# Generic archives & CSVs
+*.csv
+*.zip
+*.tar
+*.tar.gz
+
+# Whitelist submission files & deliverable
+!ke_bros_submission.zip
+!submission_country_prior_v2_w0.7.csv
+
+# Backups
+BACKUP_*/
+backup*/
+
+# IDE Configs
+*.code-workspace
+.vscode/
